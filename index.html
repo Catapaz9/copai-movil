@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CopAI</title>
+  <meta name="description" content="Demostración de CopAI con datos ficticios.">
+  <meta name="theme-color" content="#101321">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CopAI">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="iconos/icono-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="iconos/icono-180.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="luces"></div>
+  <div class="app">
+    <header class="marca"><b>CopAI</b><i></i><span>Datos ficticios</span></header>
+    <main id="vista"></main>
+  </div>
+  <div id="grabando" class="grabando oculto" role="status"><i></i><span class="texto" style="flex:1">Grabando <b>00:00</b></span><button class="boton principal" data-a="detener">Detener</button></div>
+  <div id="mensaje" class="mensaje oculto" role="status"></div>
+  <nav aria-label="Secciones"><div>
+    <a href="#inicio" data-s="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>Inicio</a>
+    <a href="#grabaciones" data-s="grabaciones"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>Grabar</a>
+    <a href="#informes" data-s="informes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 12h6M9 16h4"/></svg>Informes</a>
+    <a href="#mas" data-s="mas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>Más</a>
+  </div></nav>
+  <dialog id="hoja"></dialog>
+  <script src="tema.js"></script>
+  <script src="datos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
